@@ -1,0 +1,10 @@
+#!/usr/bin/env python3
+"""Run the shared CLI from any directory in this workbench."""
+import sys
+from pathlib import Path
+
+root = Path(__file__).resolve().parent
+sys.path.insert(0, str(root / '.research' / 'lib'))
+from workbench.cli import main
+
+raise SystemExit(main(root))

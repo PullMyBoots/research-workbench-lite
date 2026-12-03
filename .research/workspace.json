@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "kind": "main",
+  "id": "main",
+  "memory_limits": {"summary_chars": 6000, "active_logs": 40}
+}
